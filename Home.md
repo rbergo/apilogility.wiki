@@ -1,6 +1,6 @@
-# REST/Full API
+# Apilogility REST/Full API man page
 
-Formato generale:
+## Formato generale:
 ```
 Http [GET|PUT|POST|DELETE] api.log-energy.com/rest/v1.0/<api_name>[/<plant_name>[/<api_param>,...]]/<sign>
 ```
@@ -34,4 +34,8 @@ I campi di riferimento sono:
 
 ```
 {"Energia importata": 1004.05, "Energia esportata": 845.09, "Temperatura esterna": 25.10 }
+```
+Equivalente **base64 encoded**:
+```
+eyJFbmVyZ2lhIGltcG9ydGF0YSI6IDEwMDQuMDUsICJFbmVyZ2lhIGVzcG9ydGF0YSI6IDg0NS4wOSwgIlRlbXBlcmF0dXJhIGVzdGVybmEiOiAyNS4xMCB9
 ```
