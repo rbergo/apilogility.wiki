@@ -13,14 +13,17 @@ Il server controlla che sia usato il metodo Http atteso dall'API richiesta. In c
 
 **sign** è il campo validatore dell'autenticità dell'apparecchiatura che ha chiamato l'API e dell'integrità dell'URL. Corrisponde all'MD5 della stringa API (URL completo escluso il nome di dominio) con la salt string ```MRDP```. Es.: ```md5("/rest/v1.0/get_string_config/Test(1)/MRDP")```. Nel caso in cui il server non riscontri un **sign** corretto ritorna ```response = 500```.
 
+**Attenzione**  
+Tutti i campi in POST devono essere stringhe JSON **base64 encoded**
+
 ---
 
 ## API per il caricamento dadi da un datalogger
 
-### PUT
+### POST
 
 ```
-Http PUT /rest/v1.0/datalog/<serial_ID>/<sign>
+Http POST /rest/v1.0/datalog/<serial_ID>/<sign>
 ```
 
 **serial_ID** = Identificativo del datalogger. Es. `GrimmyZero:0001230123`
