@@ -18,7 +18,7 @@ Tutti i campi in POST devono essere stringhe JSON **base64 encoded**
 
 ---
 
-## API per il caricamento dadi da un datalogger
+## API per il caricamento dati da un datalogger
 
 ### POST
 
